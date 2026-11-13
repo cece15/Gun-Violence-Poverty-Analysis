@@ -8,10 +8,10 @@
 ![Years](https://img.shields.io/badge/Years-2014--2023-orange?style=flat)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat)
 
-A rigorous statistical investigation into the socioeconomic drivers of gun violence across
-U.S. states, combining **American Community Survey (ACS) census data** with the
-**Gun Violence Archive** to analyze 100,000+ incidents over 10 years using permutation
-tests, bootstrap analysis, and interactive visualizations.
+Are some states' gun violence rates higher because they are bigger, or because they are poorer?
+This project tests both explanations using **American Community Survey (ACS)** data and
+100,000+ incidents from the **Gun Violence Archive** (2014–2023), with permutation tests,
+a bootstrap and Welch's t-test.
 
 > **Authors:** Cynthia Mutua & Kate Juma
 > **Course:** Statistical Computing, Grand Valley State University
@@ -82,13 +82,14 @@ tests, bootstrap analysis, and interactive visualizations.
 ```
 gun-violence-poverty-analysis/
 │
-├── gun_violence_poverty_analysis.qmd   # Full analysis (Quarto)
-├── index.html                          # Rendered report (GitHub Pages)
-├── requirements.R                      # All R package dependencies
+├── gun-violence-poverty-analysis.qmd   # Full analysis (Quarto)
+├── census_data_state_2008-2023.csv     # ACS state data used in the analysis
+├── index.html                          # Project page (GitHub Pages)
+├── report.html                         # Full rendered report
+├── requirements.R                      # R package dependencies
 ├── data/
-│   └── README.md                       # Data sources & download instructions
-├── outputs/
-│   └── calendar_plot.png               # Saved visualizations
+│   └── README.md                       # Data sources and variable descriptions
+├── figures/                            # Saved visualizations
 └── README.md
 ```
 
@@ -110,8 +111,9 @@ gun-violence-poverty-analysis/
   suspects arrested, incident characteristics
 - **File:** `gun_violence_geo.csv`
 
-> Data files are not committed due to size. See [`data/README.md`](data/README.md)
-> for download instructions.
+> The ACS file is included in this repository. The Gun Violence Archive file is not
+> committed because of its size; see [`data/README.md`](data/README.md) for how to get it.
+> Place both CSVs in the project root before rendering.
 
 ---
 
@@ -165,7 +167,7 @@ See [`data/README.md`](data/README.md) for instructions.
 
 ### Render the report
 ```bash
-quarto render gun_violence_poverty_analysis.qmd
+quarto render gun-violence-poverty-analysis.qmd
 ```
 
 ---
@@ -202,6 +204,8 @@ suggesting both structural (poverty) and temporal drivers of gun violence.
 ---
 
 ## Team & Contributions
+
+Co-authored with **Kate Juma**.
 
 **Cynthia Mutua**
 Data dictionary (Gun Violence dataset), missingness analysis (Fig 2), string

@@ -1,7 +1,8 @@
 # Data Sources
 
-The data files for this project are not committed to this repository due to size constraints.
-Download them from the sources below and place them in this `data/` directory before rendering.
+The ACS file (`census_data_state_2008-2023.csv`) is included in the project root. The Gun Violence
+Archive file (`gun_violence_geo.csv`) is not committed because of its size. Download it from the source
+below and place it in the project root, next to the `.qmd` file, before rendering.
 
 ---
 
