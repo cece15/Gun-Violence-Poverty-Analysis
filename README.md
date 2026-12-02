@@ -1,13 +1,6 @@
 # Gun Violence & Poverty in the United States
 ### Investigating the Impact of Poverty and Population on Gun Violence Rates (2014–2023)
 
-![R](https://img.shields.io/badge/R-4.3+-276DC3?style=flat&logo=r&logoColor=white)
-![Quarto](https://img.shields.io/badge/Quarto-1.3+-blue?style=flat)
-![tidyverse](https://img.shields.io/badge/tidyverse-2.0-1A162D?style=flat)
-![Incidents](https://img.shields.io/badge/Incidents%20Analyzed-100K+-red?style=flat)
-![Years](https://img.shields.io/badge/Years-2014--2023-orange?style=flat)
-![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat)
-
 Are some states' gun violence rates higher because they are bigger, or because they are poorer?
 This project tests both explanations using **American Community Survey (ACS)** data and
 100,000+ incidents from the **Gun Violence Archive** (2014–2023), with permutation tests,
@@ -20,9 +13,9 @@ a bootstrap and Welch's t-test.
 >
 >## Live Pages
 
->  **[View Project Page](https://cece15.github.io/Gun-Violence-Poverty-Analysis/)** — Narrative walkthrough for all audiences
+>  **[View Project Page](https://cece15.github.io/Gun-Violence-Poverty-Analysis/)**: a walkthrough for any reader
 
->  **[View Full Interactive Report](https://cece15.github.io/Gun-Violence-Poverty-Analysis/report.html)** — Complete analysis with all 12 visualizations
+>  **[View Full Interactive Report](https://cece15.github.io/Gun-Violence-Poverty-Analysis/report.html)**: the full analysis with all 12 visualizations
 > 
 > Includes interactive plotly charts, animated gganimate visualizations,
 > calendar heatmaps, and U.S. state choropleth maps.
@@ -36,7 +29,7 @@ a bootstrap and Welch's t-test.
 | Poverty → Gun Violence | **Statistically significant** (permutation p < 0.05) |
 | Population → Gun Violence | **Not significant** (p = 0.259) |
 | Bootstrap 95% CI (High Poverty median) | **11.66 – 14.19** incidents per 100,000 |
-| High Poverty SD | 210.82 vs 38.55 (Low Poverty) — high variability |
+| High Poverty SD | 210.82 vs 38.55 (Low Poverty), high variability |
 | Regional pattern | Southern states (TX, FL, GA) lead in armed robbery incidents |
 | Temporal pattern | California gun deaths peak on summer weekends and holidays |
 
@@ -140,9 +133,9 @@ gun-violence-poverty-analysis/
 | Fig 6 | **U.S. choropleth** | Gun violence incidents by state (2023) |
 | Fig 7 | Horizontal bar | Armed robbery incidents by state (2019) |
 | Fig 8 | **Animated bar chart** | Top 10 incident types in California by year |
-| Fig 9 | Interactive histogram | Null distribution — population permutation test |
+| Fig 9 | Interactive histogram | Null distribution, population permutation test |
 | Fig 10 | Density plot | Gun violence rate distribution by poverty group |
-| Fig 11 | Interactive histogram | Null distribution — poverty permutation test |
+| Fig 11 | Interactive histogram | Null distribution, poverty permutation test |
 | Fig 12 | Bootstrap histogram | Bootstrap distribution of median gun violence rate |
 
 ---
@@ -197,7 +190,7 @@ compared to low-poverty areas (SD = 38.55). The 95% bootstrap confidence interva
 confirms the median gun violence rate in high-poverty states lies between
 **11.66 and 14.19 incidents per 100,000 population**.
 
-Regional patterns show southern states — Texas, Florida, Georgia — leading in armed
+Regional patterns show southern states (Texas, Florida, Georgia) leading in armed
 robbery incidents, while California's gun violence peaks on summer weekends and holidays,
 suggesting both structural (poverty) and temporal drivers of gun violence.
 
@@ -215,5 +208,3 @@ permutation tests (Figs 9 & 11), bootstrap analysis (Fig 12, Table 8),
 interactive plotly visualizations, report writing (data cleaning,
 statistical analysis, bootstrap sections)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Cynthia%20Mutua-0A66C2?style=flat&logo=linkedin)](https://linkedin.com/in/cynthia-mutua)
-[![GitHub](https://img.shields.io/badge/GitHub-cece15-181717?style=flat&logo=github)](https://github.com/cece15)
